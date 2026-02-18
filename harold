@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DiagramaDeFlujo nombre="Proceso Integral Empresarial - Exito Colombia">
+
+    <Inicio id="1">
+        <Descripcion>Inicio del proceso empresarial</Descripcion>
+    </Inicio>
+
+    <Proceso id="2">
+        <Nombre>Comercialización y Ventas</Nombre>
+        <Descripcion>
+            Definición de estrategias comerciales, gestión de proveedores,
+            promoción de productos y ejecución de ventas en tiendas físicas y canales digitales.
+        </Descripcion>
+    </Proceso>
+
+    <Proceso id="3">
+        <Nombre>Servicio al Cliente y Fidelización</Nombre>
+        <Descripcion>
+            Atención al cliente, gestión de PQRS, programas de fidelización
+            y seguimiento de satisfacción.
+        </Descripcion>
+    </Proceso>
+
+    <Decision id="4">
+        <Pregunta>¿Cliente satisfecho?</Pregunta>
+        <Si destino="5">Continúa fidelización y recompra</Si>
+        <No destino="6">Activar plan de mejora y solución de reclamo</No>
+    </Decision>
+
+    <Proceso id="5">
+        <Nombre>Gestión de Talento Humano</Nombre>
+        <Descripcion>
+            Reclutamiento, capacitación, evaluación de desempeño
+            y bienestar organizacional.
+        </Descripcion>
+    </Proceso>
+
+    <Proceso id="6">
+        <Nombre>Gestión Jurídica y Cumplimiento</Nombre>
+        <Descripcion>
+            Revisión normativa, cumplimiento legal,
+            gestión contractual y mitigación de riesgos.
+        </Descripcion>
+    </Proceso>
+
+    <Proceso id="7">
+        <Nombre>Gestión Financiera y Contable</Nombre>
+        <Descripcion>
+            Control presupuestal, contabilidad, pagos,
+            facturación y análisis financiero.
+        </Descripcion>
+    </Proceso>
+
+    <Proceso id="8">
+        <Nombre>Gestión de TI</Nombre>
+        <Descripcion>
+            Soporte tecnológico, seguridad de la información,
+            mantenimiento de sistemas y plataformas digitales.
+        </Descripcion>
+    </Proceso>
+
+    <Proceso id="9">
+        <Nombre>Gestión de Infraestructura y Mantenimiento</Nombre>
+        <Descripcion>
+            Administración de tiendas, centros logísticos,
+            mantenimiento preventivo y correctivo.
+        </Descripcion>
+    </Proceso>
+
+    <Fin id="10">
+        <Descripcion>Cierre del ciclo y retroalimentación para mejora continua</Descripcion>
+    </Fin>
+
+    <Flujo>
+        <Conexion desde="1" hacia="2"/>
+        <Conexion desde="2" hacia="3"/>
+        <Conexion desde="3" hacia="4"/>
+        <Conexion desde="4" hacia="5" condicion="Si"/>
+        <Conexion desde="4" hacia="6" condicion="No"/>
+        <Conexion desde="5" hacia="7"/>
+        <Conexion desde="6" hacia="7"/>
+        <Conexion desde="7" hacia="8"/>
+        <Conexion desde="8" hacia="9"/>
+        <Conexion desde="9" hacia="10"/>
+    </Flujo>
+
+</DiagramaDeFlujo>
